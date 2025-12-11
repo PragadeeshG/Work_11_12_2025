@@ -1,0 +1,16 @@
+create table if not exists doc_box_id_validation_object(
+box_id bigint not null,
+storage_box_code varchar(255) null,
+warehouse_location varchar(255) null,
+rack_number varchar(255) null,
+shelf_number varchar(255) null,
+department varchar(255) null,
+assigned_to varchar(255) null,
+box_creation_date varchar(255) null,
+last_audit_date varchar(255) null,
+is_sealed varchar(255) null,
+is_tempered varchar(255) null,
+validator_name varchar(255) null,
+validator_string varchar(255) null,
+validation_status varchar(255) null,
+constraint doc_box_id_validation_object_pk primary key(box_id));

@@ -1,0 +1,15 @@
+create table if not exists doc_hold_validation_object(
+hold_id bigint not null,
+document_id varchar(255) null,
+document_type varchar(255) null,
+owner_name varchar(255) null,
+business_unit varchar(255) null,
+hold_reason varchar(255) null,
+hold_cateogry varchar(255) null,
+is_legal_hold varchar(255) null,
+hold_start_date varchar(255) null,
+hold_end_date varchar(255) null,
+validator_name varchar(255) null,
+validator_string varchar(255) null,
+validator_status varchar(255) null,
+constraint doc_hold_validation_object_pk primary key(hold_id));
